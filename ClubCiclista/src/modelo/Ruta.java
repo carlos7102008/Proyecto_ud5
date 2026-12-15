@@ -8,9 +8,6 @@ package modelo;
  *
  * @author 15_1DAW
  */
-
-
-
 public class Ruta {
 
     // Atributos
@@ -23,7 +20,7 @@ public class Ruta {
 
     // Constructor
     public Ruta(String nombre, double distancia, double desnivel,
-                TipoDificultad dificultad, TipoRuta tipoRuta) {
+            TipoDificultad dificultad, TipoRuta tipoRuta) {
 
         this.nombre = nombre;
 
@@ -97,5 +94,14 @@ public class Ruta {
 
     public void setTipoRuta(TipoRuta tipoRuta) {
         this.tipoRuta = tipoRuta;
+    }
+
+    public void mostrarInformacion() {
+        System.out.println("RUTA");
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Distancia: " + distancia + " km");
+        System.out.println("Desnivel: +" + desnivel + " m");
+        System.out.println("Dificultad: " + dificultad);
+        System.out.println("Tipo de ruta: " + tipoRuta);
     }
 }
