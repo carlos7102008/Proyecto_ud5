@@ -12,7 +12,7 @@ public class Ciclista {
     private String nombre;
     private int edad;
     private Bicicleta bicicleta;
-    private static int totalCiclista = 0;
+    private static int totalCiclistas = 0;
     
     public Ciclista(String nombre, int edad, Bicicleta bicicleta){
     this.nombre = nombre;
@@ -27,5 +27,27 @@ public class Ciclista {
     }else{
         System.out.println("El ciclista tiene que tener una bici");
     }
+    totalCiclistas++;
     }
+    
+    public String getNombre(){
+    return nombre;
+    }
+    public int getEdad(){
+    return edad;
+    }
+    
+    public Bicicleta getBicicleta(){
+    return bicicleta;
+    }
+    public static int getTotalCiclistas(){
+    return totalCiclistas;
+    }
+    public void mostrarInformacion() {
+        System.out.println("CICLISTA");
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad + " años");
+        System.out.println("Bicicleta asignada: " + bicicleta.getMarca() + " " + bicicleta.getModelo());
+    }
+    
 }
