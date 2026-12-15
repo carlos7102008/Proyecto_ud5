@@ -6,6 +6,7 @@ package principal;
 
 import modelo.*;
 import utilidadesciclismo.FormateadorTiempo;
+
 /**
  *
  * @author Carlos
@@ -35,13 +36,14 @@ public class Principal {
         ciclista1.mostrarInformacion();
         ciclista2.mostrarInformacion();
 
+        System.out.println("\n");
         System.out.println(" RUTAS DEL CLUB");
         ruta1.mostrarInformacion();
         ruta2.mostrarInformacion();
-        
-        
+        System.out.println("\n");
+
         //Mostrar inscripciones  y tiempo estimado utilizando el java que el profe nos da
-        
+        System.out.println("\n");
         System.out.println(" INSCRIPCIONES Y TIEMPO ESTIMADO ");
         FormateadorTiempo formateador = new FormateadorTiempo();
 
@@ -50,13 +52,15 @@ public class Principal {
 
         ins2.mostrarInformacion();
         System.out.println("Tiempo estimado: " + formateador.formatear(ins2.calcularTiempoEstimado()));
- 
-    
-    
+
+        System.out.println("\n");
+
         // Mostrar numero total de ciclistas, rutas e inscripciones mediante metodos estaticos
+        System.out.println("\n");
         System.out.println(" RESUMEN DE TOTALES ");
         System.out.println("Total de ciclistas creados: " + Ciclista.getTotalCiclistas());
         System.out.println("Total de rutas creadas: " + Ruta.getTotalRutas());
         System.out.println("Total de inscripciones creadas: " + Inscripcion.getTotalInscripciones());
+        System.out.println("\n");
     }
 }
